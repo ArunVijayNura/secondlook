@@ -2,7 +2,7 @@
 
 **An app store removed some good apps by mistake. Which appeals should reviewers read first?** SecondLook sets the order of an appeals queue: likely mistakes first, with places kept for whoever has waited longest.
 
-[![CI](https://github.com/ArunVijayNura/secondlook/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/secondlook/actions/workflows/ci.yml)
+**[▶ Try it live](https://secondlook-appeals.streamlit.app/)** · [![CI](https://github.com/ArunVijayNura/secondlook/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/secondlook/actions/workflows/ci.yml)
 
 ![Today's reviews](docs/img/queue.png)
 
